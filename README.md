@@ -34,8 +34,8 @@
 
 - [MySite](https://github.com/VisualCreator-c/main/tree/main/Мои%20проекты/MySite) — мой учебный сайт. На нём я разбирался, как устроены HTML-страницы, формы и стили CSS.
 - [Новогодний канун](https://github.com/VisualCreator-c/main/tree/main/Мои%20проекты%20сделанные%20с%20нейросетью/novogodniy-kanun) — приложение на Go, которое добавляет на рабочий стол Windows снег и зимние декорации.
-- [Арена](https://github.com/VisualCreator-c/main/tree/main/Мои%20проекты%20сделанные%20с%20нейросетью/arena) — небольшая консольная игра на Python. Выбираешь, с кем сражаться — с зомби или скелетом.
+- [Арена](https://github.com/VisualCreator-c/main/tree/main/Мои%20проекты/arena) — небольшая консольная игра на Python. Выбираешь, с кем сражаться — с зомби или скелетом.
 
 ---
 
-MySite я написал сам. В работе над остальными проектами использовал нейросеть. [Все проекты по папкам](https://github.com/VisualCreator-c/main).
+MySite и «Арену» я написал сам. В работе над остальными проектами использовал нейросеть. [Все проекты по папкам](https://github.com/VisualCreator-c/main).
